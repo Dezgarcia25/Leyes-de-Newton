@@ -1,0 +1,132 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEWTON</title>
+    <link rel="icon" href="iconos/newton.png">
+    <link rel="stylesheet" href="Diseño.css">
+
+</head>
+<body>
+
+     <h1>Movimiento Horizontal</h1>
+
+    <div class="contenedor">
+
+        <!-- PANEL IZQUIERDO -->
+        <div class="panel-datos">
+
+            <div class="input-group">
+                <label>Masa (kg)</label>
+                <input type="number" id="masa" placeholder="Ej: 25">
+            </div>
+
+            <div class="input-group">
+                <label>Coeficiente de fricción</label>
+                <input type="number" step="0.1" id="friccionValor" placeholder="Ej: 0.3">
+            </div>
+
+            <div class="input-group">
+                <label>Fuerza (N)</label>
+                <input type="number" id="fuerzaValor" placeholder="Ej: 120">
+            </div>
+            <div class="input-group">
+                <label>Ángulo de la fuerza (°)</label>
+                <input type="number" id="angulo" placeholder="Ej: 30">
+            </div>
+            
+        </div>
+
+        <!-- ESCENA -->
+        <div class="escena">
+            <p class="descripcion">
+            Una caja se arrastra con una fuerza de 125N que actúan con un ángulo de 35°
+            respecto a la horizontal, si se tiene una masa de 25kg y existe ficción entre 
+            la caja y el suelo de 0.3 ¿Cuál será la aceleración de la caja?
+          </p>
+
+
+
+
+
+            <!-- Piso -->
+            <div class="piso"></div>
+
+            <!-- Caja -->
+            <div class="caja" id="caja">
+                Caja
+            </div>
+
+            <!-- Fuerzas -->
+            <div class="flecha fuerza">
+                Fuerza →
+            </div>
+
+            <div class="flecha friccion">
+                ← Fricción
+            </div>
+
+            <div class="flecha peso">
+                Peso ↓
+            </div>
+
+            <div class="flecha normal">
+                Normal ↑
+            </div>
+            <div class="resultados">
+
+    <h2>Resultados</h2>
+
+    <div class="resultado-item">
+        <span>Normal:</span>
+        <span id="resultadoNormal">0 N</span>
+    </div>
+
+    <div class="resultado-item">
+        <span>Fricción:</span>
+        <span id="resultadoFriccion">0 N</span>
+    </div>
+
+    <div class="resultado-item">
+        <span>Peso:</span>
+        <span id="resultadoPeso">0 N</span>
+    </div>
+
+    <div class="resultado-item">
+        <span>Aceleración:</span>
+        <span id="resultadoAceleracion">0 m/s²</span>
+    </div>
+
+</div>
+
+        </div>
+
+    </div>
+
+    <!-- BOTONES -->
+    <div class="botones">
+
+        <button id="mover">
+            Mover Caja
+        </button>
+
+        <button id="reiniciar">
+            Reiniciar
+        </button>
+
+        
+
+    </div>
+
+   <script src="logica.js"></script>
+   <footer>
+    <span>
+    © 2026 Todos los derechos reservados
+    </span> 
+    <span>
+    Segundo Laboratorio - Física
+   </span> 
+</body>
+</html>
